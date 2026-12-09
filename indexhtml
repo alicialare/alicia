@@ -30,3 +30,15 @@
          alt="Logotipo de la Universidad de Cádiz" 
          width="250">
 </a>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Enlace a la UCA</title>
+</head>
+<body>
+  <a href="https://www.uca.es/los-campus/cadiz/" target="_blank" rel="noopener noreferrer">
+    Ver información e imágenes del Campus de Cádiz (UCA)
+  </a>
+</body>
+</html>
