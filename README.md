@@ -11,5 +11,5 @@ Este repositorio forma parte de las actividades académicas desarrolladas para e
 ## Autoría y Contacto
 * **Nombre:** Alicia Lare
 * **Correo electrónico:** [alicia.larevaldes@alum.uca.es](mailto:alicia.larevaldes@alum.uca.es)
-* **Institución:** Universidad de Cádiz (UCA) - Máster en Dirección Turística
+* **Institución:** Universidad de Cádiz (UCA) - Campus Jerez de la Frontera - Máster en Dirección Turística
 * **Fecha:** 9 de diciembre de 2026
