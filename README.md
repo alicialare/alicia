@@ -1,15 +1,20 @@
-# Mi querido profesor
-
-## Descripción
-Este repositorio forma parte de las actividades académicas desarrolladas para el aprendizaje y manejo de herramientas informáticas dentro del **Máster en Dirección Turística** de la **Universidad de Cádiz (UCA)**.
-
-## Objetivos de aprendizaje
-* Comprender el funcionamiento básico de sistemas de control de versiones como Git y plataformas colaborativas como GitHub.
-* Estructurar y documentar proyectos académicos utilizando lenguaje de marcado ligero (Markdown).
-* Aplicar herramientas digitales clave para la gestión y dirección en el sector turístico.
-
-## Autoría y Contacto
-* **Nombre:** Alicia Lare
-* **Correo electrónico:** [alicia.larevaldes@alum.uca.es](mailto:alicia.larevaldes@alum.uca.es)
-* **Institución:** Universidad de Cádiz (UCA) - Campus Jerez de la Frontera - Máster en Dirección Turística
-* **Fecha:** 9 de diciembre de 2026
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Título</title>
+  <style>
+    body {
+      background-color: red;
+      color: white;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Escribe aquí tu título</h1>
+  <p>Escribe aquí tu contenido.</p>
+</body>
+</html>
