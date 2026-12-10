@@ -6,23 +6,66 @@
     <title>Mi querido profesor</title>
     <style>
         body {
-            background-color: red; /* Fondo rojo */
-            color: white;          /* Letra en blanco */
-            font-family: Arial, sans-serif;
+            background-color: #a8d8ea;
+            color: #174a78;
+            font-family: "Trebuchet MS", "Segoe UI", sans-serif;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
             margin: 0;
             text-align: center;
+        }
+
+        h1 {
+            font-family: Georgia, "Times New Roman", serif;
+            color: #163d63;
+            font-size: 2.5rem;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        .presentacion {
+            max-width: 650px;
+            margin: 0 20px 24px;
+            line-height: 1.6;
+        }
+
+        .presentacion p {
+            margin: 8px 0;
+            font-weight: normal;
+        }
+
+        .mar {
+            width: min(80%, 600px);
+            max-height: 400px;
+            object-fit: cover;
+            border: 4px solid white;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
         }
     </style>
 </head>
 <body>
 
     <h1>Mi querido profesor jueves</h1>
-    <p>Este es un ejemplo de página con fondo rojo y texto en blanco.</p>
+    <p>Alicia Lare Valdés</p>
+    <div class="presentacion">
+        <p>Estudio el Máster en Dirección Turística.</p>
+        <p>Mi interés está en el desarrollo sostenible de destinos, la gestión hotelera y la creación de experiencias únicas para los viajeros.</p>
+        <p>Me apasiona el sector turístico y aprender estrategias que permitan impulsar su crecimiento y mejorar la calidad del servicio.</p>
+    </div>
+    <img
+        class="mar"
+        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80"
+        alt="Paisaje del mar"
+    >
 
 </body>
 </html>
